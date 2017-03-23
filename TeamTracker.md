@@ -1,5 +1,3 @@
-# TeamTracker
-
 ## Contact types
 
 All simple types which follow the `xxx:` format should _"just work"_. Examples: `mailto:`, `sip:`, `tel:`
