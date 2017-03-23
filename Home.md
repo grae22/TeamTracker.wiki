@@ -2,7 +2,7 @@
 
 ## Contact types
 
-All simple types which follow the `xxx:` should _"just work"_. Examples: `mailto:`, `sip:`, `tel:`
+All simple types which follow the `xxx:` format should _"just work"_. Examples: `mailto:`, `sip:`, `tel:`
 
 The colon should be excluded when specifying these types in an import file.
 
