@@ -27,3 +27,5 @@ Skype links are more complex are must be supported explicitly in code. When sett
 `SettingsPassword` : The password to gain access to the settings page (defaults to 'admin').
 
 `PageHeader` : The title displayed above the table of statuses.
+
+'DailyStatusResetTime' : Time (on a daily basis) at which all status will be reset to inactive. Default value is 00:00 (midnight).
