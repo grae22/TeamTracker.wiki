@@ -28,4 +28,4 @@ Skype links are more complex are must be supported explicitly in code. When sett
 
 `PageHeader` : The title displayed above the table of statuses.
 
-'DailyStatusResetTime' : Time (on a daily basis) at which all status will be reset to inactive. Default value is 00:00 (midnight).
+`DailyStatusResetTime` : Time (on a daily basis) at which all status will be reset to inactive. Default value is `00:00` (midnight).
